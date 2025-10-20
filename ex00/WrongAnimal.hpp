@@ -6,7 +6,7 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 15:15:34 by xlebecq           #+#    #+#             */
-/*   Updated: 2025/10/20 16:01:09 by xlebecq          ###   ########.fr       */
+/*   Updated: 2025/10/20 17:22:44 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@ class WrongAnimal
 		WrongAnimal();
 		WrongAnimal(const WrongAnimal &src);
 		WrongAnimal& operator=(const WrongAnimal &rhs);
-		~WrongAnimal();
+		virtual ~WrongAnimal();
 
 		std::string	getType() const;
 		void	makeSound() const;

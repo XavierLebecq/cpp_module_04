@@ -6,7 +6,7 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 11:41:05 by xlebecq           #+#    #+#             */
-/*   Updated: 2025/10/20 16:02:24 by xlebecq          ###   ########.fr       */
+/*   Updated: 2025/10/20 17:19:26 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,5 +30,9 @@ int	main(void)
 	j->makeSound();
 	k->makeSound();
 	meta->makeSound();
+	delete meta;
+	delete j;
+	delete i;
+	delete k;
 	return (0);
 }
