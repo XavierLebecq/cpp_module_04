@@ -6,7 +6,7 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 11:47:50 by xlebecq           #+#    #+#             */
-/*   Updated: 2025/10/20 13:59:34 by xlebecq          ###   ########.fr       */
+/*   Updated: 2025/10/20 15:11:29 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,7 +39,7 @@ Dog::~Dog()
 	std::cout << "Dog deleting Dog class" << std::endl;
 }
 
-virtual void	Dog::makeSound() const;
+void	Dog::makeSound() const
 {
 	std::cout << "Ou a ouf, Ou a ouf" << std::endl;
 }
