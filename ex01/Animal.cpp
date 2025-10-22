@@ -6,7 +6,7 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 11:47:41 by xlebecq           #+#    #+#             */
-/*   Updated: 2025/10/20 13:55:27 by xlebecq          ###   ########.fr       */
+/*   Updated: 2025/10/22 14:52:02 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,6 +37,19 @@ Animal& Animal::operator=(const Animal& rhs)
 Animal::~Animal()
 {
 	std::cout << "Animal deleting Animal class" << std::endl;
+}
+
+std::string	Animal::getIdea(const size_t id) const
+{
+	std::cerr << "Error: Cannot find the Idea id: " << id << std::endl;	
+	return ("");
+}
+
+void	Animal::setIdea(const std::string &new_ideas, const size_t id)
+{
+	(void)new_ideas;
+	(void)id;
+	std::cerr << "Error : cannot write new_idea" << std::endl;
 }
 
 void	Animal::makeSound() const

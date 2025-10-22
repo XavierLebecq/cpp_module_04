@@ -6,7 +6,7 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 11:47:31 by xlebecq           #+#    #+#             */
-/*   Updated: 2025/10/20 16:09:51 by xlebecq          ###   ########.fr       */
+/*   Updated: 2025/10/22 17:13:07 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,8 +15,6 @@
 
 class WrongCat : public WrongAnimal
 {
-//	protected :
-//		std::string	type;
 	public :
 		WrongCat();
 		WrongCat(const WrongCat &src);
@@ -24,5 +22,5 @@ class WrongCat : public WrongAnimal
 		~WrongCat();
 
 		std::string	getType() const;
-		virtual void	makeSound() const;
+		void	makeSound() const;
 };

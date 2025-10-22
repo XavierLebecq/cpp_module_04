@@ -6,11 +6,11 @@
 #    By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/10/10 16:17:21 by xlebecq           #+#    #+#              #
-#    Updated: 2025/10/20 11:45:57 by xlebecq          ###   ########.fr        #
+#    Updated: 2025/10/22 00:45:14 by xlebecq          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-NAME = fragtrap
+NAME = brain
 
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
@@ -29,6 +29,7 @@ SRCS =	main.cpp \
 		Animal.cpp \
 		Dog.cpp \
 		Cat.cpp \
+		Brain.cpp \
 		WrongAnimal.cpp \
 		WrongCat.cpp
 		

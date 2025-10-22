@@ -6,11 +6,11 @@
 #    By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/10/10 16:17:21 by xlebecq           #+#    #+#              #
-#    Updated: 2025/10/19 22:31:17 by xlebecq          ###   ########.fr        #
+#    Updated: 2025/10/22 17:18:37 by xlebecq          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-NAME = fragtrap
+NAME = brain
 
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
@@ -25,11 +25,12 @@ BLUE  = \033[34m
 GREEN = \033[32m
 RESET = \033[0m
 
-SRCS =	FragTrap.cpp \
-		ScavTrap.cpp \
-		ClapTrap.cpp \
-		main.cpp
-
+SRCS =	main.cpp \
+		AAnimal.cpp \
+		Dog.cpp \
+		Cat.cpp \
+		Brain.cpp
+		
 OBJS = $(addprefix $(OBJS_DIR), $(SRCS:.cpp=.o))
 
 all: $(NAME)

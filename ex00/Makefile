@@ -6,11 +6,11 @@
 #    By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/10/10 16:17:21 by xlebecq           #+#    #+#              #
-#    Updated: 2025/10/20 11:45:57 by xlebecq          ###   ########.fr        #
+#    Updated: 2025/10/21 23:07:46 by xlebecq          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-NAME = fragtrap
+NAME = polymorphism
 
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
