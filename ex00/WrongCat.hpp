@@ -6,7 +6,7 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 11:47:31 by xlebecq           #+#    #+#             */
-/*   Updated: 2025/10/21 23:45:49 by xlebecq          ###   ########.fr       */
+/*   Updated: 2025/10/26 17:32:00 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,6 +21,6 @@ class WrongCat : public WrongAnimal
 		WrongCat& operator=(const WrongCat &rhs);
 		~WrongCat();
 
-		std::string	getType() const;
+		const std::string	&getType() const;
 		void	makeSound() const;
 };

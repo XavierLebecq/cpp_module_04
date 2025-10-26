@@ -6,7 +6,7 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 11:47:50 by xlebecq           #+#    #+#             */
-/*   Updated: 2025/10/20 15:11:29 by xlebecq          ###   ########.fr       */
+/*   Updated: 2025/10/26 16:37:44 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,20 +15,19 @@
 Dog::Dog()
 {
 	type = "Dog";
-	std::cout << "Dog constructor called" << std::endl;
+	std::cout << "Dog default constructor called" << std::endl;
 }
 
 Dog::Dog(const Dog& src) : Animal(src)
 {
-	std::cout << "Dog Copy constructor called" << std::endl;
-	type = src.type;
+	std::cout << "Dog copy constructor called" << std::endl;
 }
 
 Dog& Dog::operator=(const Dog& rhs)
 {
 	if (this != &rhs)
 	{
-		std::cout << "Dog Constructor assign called" << std::endl;
+		std::cout << "Dog assignment operator called" << std::endl;
 		type = rhs.type;
 	}
 	return (*this);
@@ -36,15 +35,10 @@ Dog& Dog::operator=(const Dog& rhs)
 
 Dog::~Dog()
 {
-	std::cout << "Dog deleting Dog class" << std::endl;
+	std::cout << "Dog destructor called" << std::endl;
 }
 
 void	Dog::makeSound() const
 {
 	std::cout << "Ou a ouf, Ou a ouf" << std::endl;
-}
-
-std::string	Dog::getType() const
-{
-	return (type);
 }

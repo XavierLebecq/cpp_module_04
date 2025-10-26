@@ -6,7 +6,7 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 11:48:07 by xlebecq           #+#    #+#             */
-/*   Updated: 2025/10/20 16:03:51 by xlebecq          ###   ########.fr       */
+/*   Updated: 2025/10/26 17:27:37 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ WrongAnimal::WrongAnimal()
 
 WrongAnimal::WrongAnimal(const WrongAnimal &src)
 {
-	std::cout << "WrongAnimal Copy constructor called" << std::endl;
+	std::cout << "WrongAnimal copy constructor called" << std::endl;
 	type = src.type;
 }
 
@@ -28,7 +28,7 @@ WrongAnimal& WrongAnimal::operator=(const WrongAnimal &rhs)
 {
 	if (this != &rhs)
 	{
-		std::cout << "WrongAnimal Constructor assign called" << std::endl;
+		std::cout << "WrongAnimal assignment operator called" << std::endl;
 		type = rhs.type;
 	}
 	return (*this);
@@ -36,10 +36,10 @@ WrongAnimal& WrongAnimal::operator=(const WrongAnimal &rhs)
 
 WrongAnimal::~WrongAnimal()
 {
-	std::cout << "WrongAnimal deleting WrongAnimal class" << std::endl;
+	std::cout << "WrongAnimal destructor called" << std::endl;
 }
 
-std::string	WrongAnimal::getType() const
+const std::string	&WrongAnimal::getType() const
 {
 	return (type);
 }

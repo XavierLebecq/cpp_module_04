@@ -6,7 +6,7 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 11:41:05 by xlebecq           #+#    #+#             */
-/*   Updated: 2025/10/21 23:46:30 by xlebecq          ###   ########.fr       */
+/*   Updated: 2025/10/26 14:05:42 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,18 +18,23 @@
 
 int	main(void)
 {
-	const	Animal* meta = new Animal();
-	const	Animal*	j = new Dog();
-	const	Animal* i = new Cat();
-	const	WrongAnimal* k = new WrongCat();
+	std::cout << "=== Correct Animals ===" << std::endl;
+	const Animal	*meta = new Animal();
+	const Animal	*j = new Dog();
+	const Animal	*i = new Cat();
 
-	std::cout << j->getType() << " " << std::endl;
-	std::cout << i->getType() << " " << std::endl;
-	std::cout << k->getType() << " " << std::endl;
+	std::cout << j->getType() << std::endl;
+	std::cout << i->getType() << std::endl;
 	i->makeSound();
 	j->makeSound();
-	k->makeSound();
 	meta->makeSound();
+
+	std::cout << std::endl << "=== Wrong Animals ===" << std::endl;
+	const WrongAnimal	*k = new WrongCat();
+	std::cout << k->getType() << std::endl;
+	k->makeSound();
+
+	std::cout << std::endl << "=== Destruction ===" << std::endl;
 	delete meta;
 	delete j;
 	delete i;

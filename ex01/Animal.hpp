@@ -6,7 +6,7 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 11:46:35 by xlebecq           #+#    #+#             */
-/*   Updated: 2025/10/22 14:49:48 by xlebecq          ###   ########.fr       */
+/*   Updated: 2025/10/26 18:30:11 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,7 +25,8 @@ class Animal
 		virtual ~Animal();
 
 		virtual std::string	getIdea(const size_t id) const;
-		virtual void		setIdea(const std::string &new_ideas, const size_t id);
+		virtual void		setIdea(const std::string &new_ideas,
+		const size_t id);
 		virtual void	makeSound() const;
 		std::string	getType() const;
 };

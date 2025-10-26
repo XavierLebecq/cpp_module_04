@@ -6,7 +6,7 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 11:46:58 by xlebecq           #+#    #+#             */
-/*   Updated: 2025/10/20 16:09:36 by xlebecq          ###   ########.fr       */
+/*   Updated: 2025/10/26 16:38:46 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,14 +15,11 @@
 
 class Dog : public Animal
 {
-//	protected:
-//		std::string type;
 	public:
-		Dog();
-		Dog(const Dog& src);
-		Dog& operator=(const Dog& rhs);
-		~Dog();
+		Dog		();
+		Dog		(const Dog& src);
+		Dog		&operator=(const Dog& rhs);
+		~Dog		();
 
-		virtual void	makeSound() const;
-		std::string		getType() const;
+		void	makeSound() const;
 };
